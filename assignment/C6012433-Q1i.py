@@ -13,5 +13,5 @@ a4=data[0,3]
 a5=data[0,4]
 
 x= float(input("what x value would you like to use"))
-v= a1*cos(((a2*x)+a3)+a4*e**-x*a5)
+v= a1*cos(((a2*x)+a3)+a4*e**(-x*a5))
 print(v)
