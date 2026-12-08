@@ -3,6 +3,7 @@ import sympy as sp
 import numpy as np
 from numpy import cos
 from sympy import *
+from sympy.abc import x,y,z
 from numpy import e
 data = np.genfromtxt("input.csv", delimiter=",")
 a1=data[0,0]
