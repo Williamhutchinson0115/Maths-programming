@@ -13,7 +13,7 @@ a3=data[0,2]
 a4=data[0,3]
 a5=data[0,4]
 
-f= a1*cos(((a2*x)+a3)+a4*e**-x*a5)
+f= a1*cos(((a2*x)+a3)+a4*e**(-x*a5))
 y=int(input("what order derivative would you like?"))
 d=diff(f,x,y)
 print(d)
