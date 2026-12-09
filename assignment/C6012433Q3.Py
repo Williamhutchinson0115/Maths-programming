@@ -1,12 +1,6 @@
 import sympy as sp
 import numpy as np
 from sympy.abc import x,y,z
-
-from numpy import cos
-from sympy import *
-from numpy import e
-from numpy import sqrt
-from numpy import pi
 import random
 b=random.randint(1,100)
 a=float(input("please choose a number"))
