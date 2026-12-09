@@ -3,10 +3,12 @@ import numpy as np
 from sympy.abc import x,y,z
 import random
 b=random.randint(1,100)
+#random integer is selected from the random package and will make the code select a random number from 1-100, setting this as a variable makes it easier to refer to later on.
 a=float(input("please choose a number"))
 
 if a==b :
     print ("Wow a guess in 1, are you cheating?")
+#These sarcastic comments help to make the game feel less repetative to the player.
     exit()
 if a>b:
         print("The number you have selected is too large")
@@ -34,6 +36,7 @@ e=float(input("Take another guess (2 remaining)"))
 if e==b :
         print ("Wow a guess in 4,you almost lost.")
         exit()
+#simple inequalities help to keep the code clean and easy to understand rather than using complex functions to keep the code smaller. 
 if e>b:
         print("The number you have selected is too large")
 else :
