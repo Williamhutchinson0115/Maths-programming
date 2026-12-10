@@ -10,11 +10,11 @@ from numpy import sqrt
 from numpy import pi
 data = np.genfromtxt("input.csv", delimiter=",")
 a1=data[0,0]
-a2=data[0,1]
-a3=data[0,2]
-a4=data[0,3]
-a5=data[0,4]
+a2=data[1,0]
+a3=data[2,0]
+a4=data[3,0]
+a5=data[4,0]
 
 f= a1*cos(((a2*x)+a3)+a4*(e**(-x*a5)))
-i = integrate(f,[x,pi,2*sqrt(10)])
+i = integrate(f,[x,pi,2*sqrt(10)]).evalf()
 print(i)
